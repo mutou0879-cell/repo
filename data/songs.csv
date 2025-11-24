@@ -1,0 +1,51 @@
+song_id,title,artist,album,genre,year,duration_seconds,popularity_score
+1,Bohemian Rhapsody,Queen,A Night at the Opera,Rock,1975,354,95
+2,Billie Jean,Michael Jackson,Thriller,Pop,1982,294,98
+3,Smells Like Teen Spirit,Nirvana,Nevermind,Grunge,1991,301,92
+4,Hotel California,Eagles,Hotel California,Rock,1977,391,94
+5,Imagine,John Lennon,Imagine,Rock,1971,183,96
+6,Stairway to Heaven,Led Zeppelin,Led Zeppelin IV,Rock,1971,482,97
+7,Like a Rolling Stone,Bob Dylan,Highway 61 Revisited,Folk Rock,1965,369,91
+8,What's Going On,Marvin Gaye,What's Going On,Soul,1971,232,89
+9,Respect,Aretha Franklin,I Never Loved a Man the Way I Love You,Soul,1967,148,93
+10,Good Vibrations,The Beach Boys,Smiley Smile,Pop,1966,219,88
+11,Sweet Child O' Mine,Guns N' Roses,Appetite for Destruction,Rock,1987,356,90
+12,Superstition,Stevie Wonder,Talking Book,Funk,1972,245,92
+13,Purple Haze,Jimi Hendrix,Are You Experienced,Rock,1967,170,89
+14,Hey Jude,The Beatles,Hey Jude,Rock,1968,431,97
+15,Yesterday,The Beatles,Help!,Rock,1965,123,95
+16,Stand By Me,Ben E. King,Don't Play That Song!,Soul,1961,179,90
+17,I Want to Hold Your Hand,The Beatles,Meet the Beatles!,Rock,1963,145,94
+18,One,U2,Achtung Baby,Rock,1991,276,87
+19,Every Breath You Take,The Police,Synchronicity,Rock,1983,253,91
+20,Bridge Over Troubled Water,Simon & Garfunkel,Bridge Over Troubled Water,Folk Rock,1970,296,93
+21,Rocket Man,Elton John,Honky Château,Pop Rock,1972,284,88
+22,Dancing Queen,ABBA,Arrival,Pop,1976,230,92
+23,Don't Stop Believin',Journey,Escape,Rock,1981,250,94
+24,Lose Yourself,Eminem,8 Mile Soundtrack,Hip Hop,2002,326,96
+25,Crazy,Gnarls Barkley,St. Elsewhere,Soul,2006,178,89
+26,Rolling in the Deep,Adele,21,Pop,2010,228,95
+27,Uptown Funk,Mark Ronson ft. Bruno Mars,Uptown Special,Funk,2014,269,97
+28,Blinding Lights,The Weeknd,After Hours,Synth-pop,2019,200,98
+29,Shape of You,Ed Sheeran,÷ (Divide),Pop,2017,233,96
+30,Old Town Road,Lil Nas X,7,Country Rap,2019,113,94
+31,Take Five,Dave Brubeck,Time Out,Jazz,1959,324,85
+32,So What,Miles Davis,Kind of Blue,Jazz,1959,562,87
+33,In the Mood,Glenn Miller,Glenn Miller and His Orchestra,Big Band,1939,221,84
+34,Fly Me to the Moon,Frank Sinatra,It Might as Well Be Swing,Jazz,1964,148,88
+35,Summertime,Ella Fitzgerald & Louis Armstrong,Porgy and Bess,Jazz,1957,275,86
+36,Autumn Leaves,Nat King Cole,Penthouse Serenade,Jazz,1955,178,83
+37,My Favorite Things,John Coltrane,My Favorite Things,Jazz,1961,837,86
+38,Blue Train,John Coltrane,Blue Train,Jazz,1957,643,84
+39,Song for My Father,Horace Silver,Song for My Father,Jazz,1965,441,82
+40,Cantaloupe Island,Herbie Hancock,Empyrean Isles,Jazz,1964,331,83
+41,Born to Run,Bruce Springsteen,Born to Run,Rock,1975,270,91
+42,Thunder Road,Bruce Springsteen,Born to Run,Rock,1975,289,88
+43,Go Your Own Way,Fleetwood Mac,Rumours,Rock,1977,218,90
+44,Dreams,Fleetwood Mac,Rumours,Rock,1977,257,92
+45,Livin' on a Prayer,Bon Jovi,Slippery When Wet,Rock,1986,249,93
+46,Sweet Home Alabama,Lynyrd Skynyrd,Second Helping,Rock,1974,284,91
+47,Free Bird,Lynyrd Skynyrd,Pronounced 'Lĕh-'nérd 'Skin-'nérd,Rock,1973,548,90
+48,Roxanne,The Police,Outlandos d'Amour,Rock,1978,192,87
+49,Message in a Bottle,The Police,Reggatta de Blanc,Rock,1979,291,86
+50,Another Brick in the Wall,Pink Floyd,The Wall,Rock,1979,238,93
