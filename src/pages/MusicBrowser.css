@@ -1,0 +1,51 @@
+.music-browser {
+  width: 100%;
+}
+
+.browser-header {
+  margin-bottom: 2rem;
+}
+
+.browser-header h1 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.browser-header p {
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+}
+
+.results-count {
+  color: var(--text-secondary);
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+}
+
+.tracks-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+  animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .browser-header h1 {
+    font-size: 1.5rem;
+  }
+
+  .tracks-grid {
+    grid-template-columns: 1fr;
+  }
+}
