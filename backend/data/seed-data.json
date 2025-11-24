@@ -1,0 +1,266 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "music_lover_1",
+      "email": "user1@example.com",
+      "created_at": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "username": "indie_fan",
+      "email": "user2@example.com",
+      "created_at": "2024-01-02T00:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "username": "rock_enthusiast",
+      "email": "user3@example.com",
+      "created_at": "2024-01-03T00:00:00.000Z"
+    }
+  ],
+  "tracks": [
+    {
+      "id": 1,
+      "title": "Bohemian Rhapsody",
+      "artist": "Queen",
+      "album": "A Night at the Opera",
+      "genre": "Rock",
+      "duration": 354,
+      "year": 1975,
+      "popularity": 95
+    },
+    {
+      "id": 2,
+      "title": "Imagine",
+      "artist": "John Lennon",
+      "album": "Imagine",
+      "genre": "Pop",
+      "duration": 183,
+      "year": 1971,
+      "popularity": 92
+    },
+    {
+      "id": 3,
+      "title": "Billie Jean",
+      "artist": "Michael Jackson",
+      "album": "Thriller",
+      "genre": "Pop",
+      "duration": 294,
+      "year": 1982,
+      "popularity": 94
+    },
+    {
+      "id": 4,
+      "title": "Stairway to Heaven",
+      "artist": "Led Zeppelin",
+      "album": "Led Zeppelin IV",
+      "genre": "Rock",
+      "duration": 482,
+      "year": 1971,
+      "popularity": 93
+    },
+    {
+      "id": 5,
+      "title": "Hey Jude",
+      "artist": "The Beatles",
+      "album": "Hey Jude",
+      "genre": "Rock",
+      "duration": 431,
+      "year": 1968,
+      "popularity": 91
+    },
+    {
+      "id": 6,
+      "title": "Sweet Child O' Mine",
+      "artist": "Guns N' Roses",
+      "album": "Appetite for Destruction",
+      "genre": "Rock",
+      "duration": 356,
+      "year": 1987,
+      "popularity": 89
+    },
+    {
+      "id": 7,
+      "title": "Smells Like Teen Spirit",
+      "artist": "Nirvana",
+      "album": "Nevermind",
+      "genre": "Grunge",
+      "duration": 301,
+      "year": 1991,
+      "popularity": 90
+    },
+    {
+      "id": 8,
+      "title": "Hotel California",
+      "artist": "Eagles",
+      "album": "Hotel California",
+      "genre": "Rock",
+      "duration": 391,
+      "year": 1976,
+      "popularity": 88
+    },
+    {
+      "id": 9,
+      "title": "Yesterday",
+      "artist": "The Beatles",
+      "album": "Help!",
+      "genre": "Pop",
+      "duration": 125,
+      "year": 1965,
+      "popularity": 87
+    },
+    {
+      "id": 10,
+      "title": "Like a Rolling Stone",
+      "artist": "Bob Dylan",
+      "album": "Highway 61 Revisited",
+      "genre": "Rock",
+      "duration": 369,
+      "year": 1965,
+      "popularity": 86
+    },
+    {
+      "id": 11,
+      "title": "Purple Haze",
+      "artist": "Jimi Hendrix",
+      "album": "Are You Experienced",
+      "genre": "Rock",
+      "duration": 170,
+      "year": 1967,
+      "popularity": 85
+    },
+    {
+      "id": 12,
+      "title": "Wonderwall",
+      "artist": "Oasis",
+      "album": "(What's the Story) Morning Glory?",
+      "genre": "Rock",
+      "duration": 258,
+      "year": 1995,
+      "popularity": 88
+    },
+    {
+      "id": 13,
+      "title": "What's Going On",
+      "artist": "Marvin Gaye",
+      "album": "What's Going On",
+      "genre": "Soul",
+      "duration": 232,
+      "year": 1971,
+      "popularity": 84
+    },
+    {
+      "id": 14,
+      "title": "Respect",
+      "artist": "Aretha Franklin",
+      "album": "I Never Loved a Man the Way I Love You",
+      "genre": "Soul",
+      "duration": 148,
+      "year": 1967,
+      "popularity": 83
+    },
+    {
+      "id": 15,
+      "title": "God Save the Queen",
+      "artist": "Sex Pistols",
+      "album": "Never Mind the Bollocks",
+      "genre": "Punk",
+      "duration": 200,
+      "year": 1977,
+      "popularity": 82
+    },
+    {
+      "id": 16,
+      "title": "Creep",
+      "artist": "Radiohead",
+      "album": "Pablo Honey",
+      "genre": "Alternative",
+      "duration": 238,
+      "year": 1992,
+      "popularity": 87
+    },
+    {
+      "id": 17,
+      "title": "Superstition",
+      "artist": "Stevie Wonder",
+      "album": "Talking Book",
+      "genre": "Funk",
+      "duration": 245,
+      "year": 1972,
+      "popularity": 86
+    },
+    {
+      "id": 18,
+      "title": "I Want to Hold Your Hand",
+      "artist": "The Beatles",
+      "album": "Meet the Beatles!",
+      "genre": "Pop",
+      "duration": 145,
+      "year": 1963,
+      "popularity": 85
+    },
+    {
+      "id": 19,
+      "title": "Good Vibrations",
+      "artist": "The Beach Boys",
+      "album": "Smiley Smile",
+      "genre": "Pop",
+      "duration": 219,
+      "year": 1966,
+      "popularity": 84
+    },
+    {
+      "id": 20,
+      "title": "Born to Run",
+      "artist": "Bruce Springsteen",
+      "album": "Born to Run",
+      "genre": "Rock",
+      "duration": 270,
+      "year": 1975,
+      "popularity": 83
+    }
+  ],
+  "ratings": [
+    {
+      "id": 1,
+      "user_id": 1,
+      "track_id": 1,
+      "rating": 5,
+      "created_at": "2024-01-15T10:30:00.000Z",
+      "updated_at": "2024-01-15T10:30:00.000Z"
+    },
+    {
+      "id": 2,
+      "user_id": 1,
+      "track_id": 3,
+      "rating": 4,
+      "created_at": "2024-01-15T11:00:00.000Z",
+      "updated_at": "2024-01-15T11:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "user_id": 2,
+      "track_id": 2,
+      "rating": 5,
+      "created_at": "2024-01-16T09:00:00.000Z",
+      "updated_at": "2024-01-16T09:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "user_id": 2,
+      "track_id": 7,
+      "rating": 5,
+      "created_at": "2024-01-16T10:00:00.000Z",
+      "updated_at": "2024-01-16T10:00:00.000Z"
+    },
+    {
+      "id": 5,
+      "user_id": 3,
+      "track_id": 4,
+      "rating": 5,
+      "created_at": "2024-01-17T14:00:00.000Z",
+      "updated_at": "2024-01-17T14:00:00.000Z"
+    }
+  ]
+}
