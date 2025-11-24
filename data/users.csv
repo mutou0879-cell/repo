@@ -1,0 +1,6 @@
+user_id,username,email,join_date,favorite_genres
+1,alice_music,alice@example.com,2023-01-15,Rock|Pop
+2,bob_beats,bob@example.com,2023-02-20,Jazz|Soul
+3,charlie_tunes,charlie@example.com,2023-03-10,Hip Hop|Funk
+4,diana_songs,diana@example.com,2023-04-05,Pop|Soul
+5,evan_melody,evan@example.com,2023-05-12,Rock|Grunge
