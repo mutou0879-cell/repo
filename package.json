@@ -1,0 +1,32 @@
+{
+  "name": "music-recommendation-system",
+  "version": "1.0.0",
+  "description": "A personalized music recommendation system with demo data",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "npm run dev --workspace=backend",
+    "dev:frontend": "npm run dev --workspace=frontend",
+    "build": "npm run build --workspace=frontend",
+    "load-data": "node scripts/load_data.js"
+  },
+  "keywords": [
+    "music",
+    "recommendation",
+    "collaborative-filtering",
+    "demo"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  },
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=7.0.0"
+  }
+}

@@ -1,0 +1,34 @@
+.rating-stars {
+  display: flex;
+  gap: 0.25rem;
+  justify-content: center;
+}
+
+.star {
+  background: none;
+  border: none;
+  font-size: 2rem;
+  color: var(--border);
+  cursor: pointer;
+  transition: all 0.2s;
+  padding: 0;
+  line-height: 1;
+}
+
+.star:hover {
+  transform: scale(1.2);
+}
+
+.star.filled {
+  color: #fbbf24;
+  text-shadow: 0 0 10px rgba(251, 191, 36, 0.5);
+}
+
+.rating-stars.disabled .star {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.rating-stars.disabled .star:hover {
+  transform: none;
+}

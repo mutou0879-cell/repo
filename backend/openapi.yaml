@@ -1,0 +1,497 @@
+openapi: 3.0.3
+info:
+  title: Music API
+  description: RESTful API for managing music catalog, user ratings, and recommendations
+  version: 1.0.0
+  contact:
+    email: api@example.com
+  license:
+    name: MIT
+
+servers:
+  - url: http://localhost:3000
+    description: Development server
+
+tags:
+  - name: tracks
+    description: Music catalog operations
+  - name: ratings
+    description: User rating operations
+  - name: recommendations
+    description: Music recommendation operations
+
+paths:
+  /:
+    get:
+      summary: Get API information
+      description: Returns API metadata and available endpoints
+      responses:
+        '200':
+          description: Successful response
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  message:
+                    type: string
+                  version:
+                    type: string
+                  endpoints:
+                    type: object
+
+  /health:
+    get:
+      summary: Health check
+      description: Returns server health status
+      responses:
+        '200':
+          description: Server is healthy
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  status:
+                    type: string
+                    example: ok
+                  timestamp:
+                    type: string
+                    format: date-time
+
+  /api/tracks:
+    get:
+      tags:
+        - tracks
+      summary: List tracks
+      description: Get paginated list of tracks with optional filters
+      parameters:
+        - in: query
+          name: page
+          schema:
+            type: integer
+            minimum: 1
+            default: 1
+          description: Page number
+        - in: query
+          name: limit
+          schema:
+            type: integer
+            minimum: 1
+            maximum: 100
+            default: 10
+          description: Items per page
+        - in: query
+          name: artist
+          schema:
+            type: string
+          description: Filter by artist name (partial match)
+        - in: query
+          name: genre
+          schema:
+            type: string
+          description: Filter by genre (partial match)
+        - in: query
+          name: year
+          schema:
+            type: integer
+          description: Filter by release year (exact match)
+        - in: query
+          name: search
+          schema:
+            type: string
+          description: Search in title, artist, or album
+      responses:
+        '200':
+          description: Successful response
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  data:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/Track'
+                  pagination:
+                    $ref: '#/components/schemas/Pagination'
+        '400':
+          description: Invalid parameters
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+
+  /api/tracks/{id}:
+    get:
+      tags:
+        - tracks
+      summary: Get track by ID
+      description: Returns detailed information about a specific track including ratings
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: integer
+          description: Track ID
+      responses:
+        '200':
+          description: Successful response
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: '#/components/schemas/Track'
+                  - type: object
+                    properties:
+                      ratings:
+                        type: object
+                        properties:
+                          average:
+                            type: number
+                            nullable: true
+                          count:
+                            type: integer
+        '404':
+          description: Track not found
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+
+  /api/ratings:
+    post:
+      tags:
+        - ratings
+      summary: Create rating
+      description: Submit a new rating for a track
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+                - user_id
+                - track_id
+                - rating
+              properties:
+                user_id:
+                  type: integer
+                  minimum: 1
+                track_id:
+                  type: integer
+                  minimum: 1
+                rating:
+                  type: integer
+                  minimum: 1
+                  maximum: 5
+      responses:
+        '201':
+          description: Rating created successfully
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  message:
+                    type: string
+                  data:
+                    $ref: '#/components/schemas/Rating'
+        '400':
+          description: Validation error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '404':
+          description: User or track not found
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '409':
+          description: Rating already exists
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+
+  /api/ratings/{id}:
+    put:
+      tags:
+        - ratings
+      summary: Update rating
+      description: Update an existing rating
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: integer
+          description: Rating ID
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+                - rating
+              properties:
+                rating:
+                  type: integer
+                  minimum: 1
+                  maximum: 5
+      responses:
+        '200':
+          description: Rating updated successfully
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  message:
+                    type: string
+                  data:
+                    $ref: '#/components/schemas/Rating'
+        '400':
+          description: Validation error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '404':
+          description: Rating not found
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+
+    delete:
+      tags:
+        - ratings
+      summary: Delete rating
+      description: Delete an existing rating
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: integer
+          description: Rating ID
+      responses:
+        '200':
+          description: Rating deleted successfully
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  message:
+                    type: string
+        '404':
+          description: Rating not found
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+
+  /api/ratings/user/{userId}:
+    get:
+      tags:
+        - ratings
+      summary: Get user ratings
+      description: Get paginated list of user's rating history
+      parameters:
+        - in: path
+          name: userId
+          required: true
+          schema:
+            type: integer
+          description: User ID
+        - in: query
+          name: page
+          schema:
+            type: integer
+            minimum: 1
+            default: 1
+          description: Page number
+        - in: query
+          name: limit
+          schema:
+            type: integer
+            minimum: 1
+            maximum: 100
+            default: 10
+          description: Items per page
+      responses:
+        '200':
+          description: Successful response
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  data:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/UserRating'
+                  pagination:
+                    $ref: '#/components/schemas/Pagination'
+        '404':
+          description: User not found
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+
+  /api/recommendations/{userId}:
+    get:
+      tags:
+        - recommendations
+      summary: Get recommendations
+      description: Get personalized music recommendations for a user
+      parameters:
+        - in: path
+          name: userId
+          required: true
+          schema:
+            type: integer
+          description: User ID
+        - in: query
+          name: limit
+          schema:
+            type: integer
+            minimum: 1
+            default: 10
+          description: Number of recommendations
+      responses:
+        '200':
+          description: Successful response
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  message:
+                    type: string
+                  note:
+                    type: string
+                  data:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/Track'
+                  metadata:
+                    type: object
+                    properties:
+                      user_id:
+                        type: integer
+                      total_user_ratings:
+                        type: integer
+                      recommendation_count:
+                        type: integer
+        '404':
+          description: User not found
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+
+components:
+  schemas:
+    Track:
+      type: object
+      properties:
+        id:
+          type: integer
+        title:
+          type: string
+        artist:
+          type: string
+        album:
+          type: string
+          nullable: true
+        genre:
+          type: string
+          nullable: true
+        duration:
+          type: integer
+          description: Duration in seconds
+        year:
+          type: integer
+        popularity:
+          type: integer
+          description: Popularity score 0-100
+        created_at:
+          type: string
+          format: date-time
+
+    Rating:
+      type: object
+      properties:
+        id:
+          type: integer
+        user_id:
+          type: integer
+        track_id:
+          type: integer
+        rating:
+          type: integer
+          minimum: 1
+          maximum: 5
+        created_at:
+          type: string
+          format: date-time
+        updated_at:
+          type: string
+          format: date-time
+
+    UserRating:
+      allOf:
+        - $ref: '#/components/schemas/Rating'
+        - type: object
+          properties:
+            title:
+              type: string
+            artist:
+              type: string
+            album:
+              type: string
+              nullable: true
+            genre:
+              type: string
+              nullable: true
+            duration:
+              type: integer
+            year:
+              type: integer
+
+    Pagination:
+      type: object
+      properties:
+        page:
+          type: integer
+        limit:
+          type: integer
+        total:
+          type: integer
+        totalPages:
+          type: integer
+        hasNext:
+          type: boolean
+        hasPrev:
+          type: boolean
+
+    Error:
+      type: object
+      properties:
+        error:
+          type: string
+        message:
+          type: string
+        details:
+          type: array
+          items:
+            type: string
