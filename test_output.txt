@@ -1,0 +1,151 @@
+============================================================
+Testing Collaborative Filtering Recommendations
+============================================================
+
+============================================================
+User: alice_music (ID: 1)
+Favorite Genres: Rock|Pop
+------------------------------------------------------------
+Number of songs rated: 5
+
+User-Based CF Recommendations:
+------------------------------------------------------------
+1. Smells Like Teen Spirit - Nirvana
+   Genre: Grunge, Predicted Rating: 5.00
+2. Born to Run - Bruce Springsteen
+   Genre: Rock, Predicted Rating: 5.00
+3. Sweet Child O' Mine - Guns N' Roses
+   Genre: Rock, Predicted Rating: 5.00
+4. Free Bird - Lynyrd Skynyrd
+   Genre: Rock, Predicted Rating: 4.00
+
+Item-Based CF Recommendations:
+------------------------------------------------------------
+1. Smells Like Teen Spirit - Nirvana
+   Genre: Grunge, Predicted Rating: 5.00
+2. Born to Run - Bruce Springsteen
+   Genre: Rock, Predicted Rating: 5.00
+3. Sweet Child O' Mine - Guns N' Roses
+   Genre: Rock, Predicted Rating: 5.00
+4. Free Bird - Lynyrd Skynyrd
+   Genre: Rock, Predicted Rating: 5.00
+
+============================================================
+User: bob_beats (ID: 2)
+Favorite Genres: Jazz|Soul
+------------------------------------------------------------
+Number of songs rated: 5
+
+User-Based CF Recommendations:
+------------------------------------------------------------
+1. Lose Yourself - Eminem
+   Genre: Hip Hop, Predicted Rating: 5.00
+2. Uptown Funk - Mark Ronson ft. Bruno Mars
+   Genre: Funk, Predicted Rating: 5.00
+3. Crazy - Gnarls Barkley
+   Genre: Soul, Predicted Rating: 4.00
+4. Billie Jean - Michael Jackson
+   Genre: Pop, Predicted Rating: 3.00
+
+Item-Based CF Recommendations:
+------------------------------------------------------------
+1. Billie Jean - Michael Jackson
+   Genre: Pop, Predicted Rating: 4.00
+2. Lose Yourself - Eminem
+   Genre: Hip Hop, Predicted Rating: 4.00
+3. Crazy - Gnarls Barkley
+   Genre: Soul, Predicted Rating: 4.00
+4. Uptown Funk - Mark Ronson ft. Bruno Mars
+   Genre: Funk, Predicted Rating: 4.00
+
+============================================================
+User: charlie_tunes (ID: 3)
+Favorite Genres: Hip Hop|Funk
+------------------------------------------------------------
+Number of songs rated: 5
+
+User-Based CF Recommendations:
+------------------------------------------------------------
+1. So What - Miles Davis
+   Genre: Jazz, Predicted Rating: 5.00
+2. What's Going On - Marvin Gaye
+   Genre: Soul, Predicted Rating: 5.00
+3. Rolling in the Deep - Adele
+   Genre: Pop, Predicted Rating: 5.00
+4. Shape of You - Ed Sheeran
+   Genre: Pop, Predicted Rating: 5.00
+5. Take Five - Dave Brubeck
+   Genre: Jazz, Predicted Rating: 5.00
+
+Item-Based CF Recommendations:
+------------------------------------------------------------
+1. So What - Miles Davis
+   Genre: Jazz, Predicted Rating: 4.00
+2. Fly Me to the Moon - Frank Sinatra
+   Genre: Jazz, Predicted Rating: 4.00
+3. What's Going On - Marvin Gaye
+   Genre: Soul, Predicted Rating: 4.00
+4. Take Five - Dave Brubeck
+   Genre: Jazz, Predicted Rating: 4.00
+5. Dancing Queen - ABBA
+   Genre: Pop, Predicted Rating: 3.00
+
+============================================================
+User: diana_songs (ID: 4)
+Favorite Genres: Pop|Soul
+------------------------------------------------------------
+Number of songs rated: 5
+
+User-Based CF Recommendations:
+------------------------------------------------------------
+1. Lose Yourself - Eminem
+   Genre: Hip Hop, Predicted Rating: 5.00
+2. Uptown Funk - Mark Ronson ft. Bruno Mars
+   Genre: Funk, Predicted Rating: 5.00
+3. Superstition - Stevie Wonder
+   Genre: Funk, Predicted Rating: 4.00
+4. Crazy - Gnarls Barkley
+   Genre: Soul, Predicted Rating: 4.00
+
+Item-Based CF Recommendations:
+------------------------------------------------------------
+1. Superstition - Stevie Wonder
+   Genre: Funk, Predicted Rating: 5.00
+2. Lose Yourself - Eminem
+   Genre: Hip Hop, Predicted Rating: 5.00
+3. Crazy - Gnarls Barkley
+   Genre: Soul, Predicted Rating: 5.00
+4. Uptown Funk - Mark Ronson ft. Bruno Mars
+   Genre: Funk, Predicted Rating: 5.00
+
+============================================================
+User: evan_melody (ID: 5)
+Favorite Genres: Rock|Grunge
+------------------------------------------------------------
+Number of songs rated: 5
+
+User-Based CF Recommendations:
+------------------------------------------------------------
+1. Stairway to Heaven - Led Zeppelin
+   Genre: Rock, Predicted Rating: 5.00
+2. Another Brick in the Wall - Pink Floyd
+   Genre: Rock, Predicted Rating: 5.00
+3. Hey Jude - The Beatles
+   Genre: Rock, Predicted Rating: 4.00
+4. Don't Stop Believin' - Journey
+   Genre: Rock, Predicted Rating: 4.00
+
+Item-Based CF Recommendations:
+------------------------------------------------------------
+1. Stairway to Heaven - Led Zeppelin
+   Genre: Rock, Predicted Rating: 4.00
+2. Hey Jude - The Beatles
+   Genre: Rock, Predicted Rating: 4.00
+3. Another Brick in the Wall - Pink Floyd
+   Genre: Rock, Predicted Rating: 4.00
+4. Don't Stop Believin' - Journey
+   Genre: Rock, Predicted Rating: 4.00
+
+============================================================
+✓ All tests completed successfully!
+============================================================
