@@ -2,7 +2,6 @@
   "name": "music-recommendation-system",
   "version": "1.0.0",
   "description": "A personalized music recommendation system with demo data",
-  "type": "module",
   "private": true,
   "workspaces": [
     "backend",
